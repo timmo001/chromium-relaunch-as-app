@@ -9,7 +9,7 @@ dispatch:
   - lint-general.yml
 tools:
   - repo: omacom/omarchy
-    reviewed: v4.6.0-rc3
+    reviewed: v4.6.0
     prereleases: true
     review: >-
       Check that omarchy-launch-webapp keeps its name, its
