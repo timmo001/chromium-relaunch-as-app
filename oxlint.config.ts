@@ -5,8 +5,10 @@ export default defineConfig({
   extends: [effectRulesConfig],
   options: {
     typeAware: true,
+    typeCheck: true,
     maxWarnings: 0,
   },
+  ignorePatterns: [".agents/skills/**"],
   overrides: [
     {
       files: ["src/background.ts", "src/popup.ts"],
