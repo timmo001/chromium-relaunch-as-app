@@ -192,7 +192,7 @@ specifiers = ["0.25.0"]
 version = "1.38.0"
 backend = "pipx:yamllint"
 specifiers = ["1.38.0"]
-uv = { path = ".mise/locks/pipx-yamllint/1.38.0", digest = "sha256:c0641ff314ba029a139c0cb145f6e0c9ce17e6c43e694a8a66fc0a79e0fc5c5d" }
+uv = { path = ".mise/locks/pipx-yamllint/1.38.0", digest = "sha256:20b6e29954927c0a81bae5c6b48d02bd2e4eb9d8b6c41cbef43c7acc31c6d8a6" }
 
 [[tools.python]]
 version = "3.14.11"
